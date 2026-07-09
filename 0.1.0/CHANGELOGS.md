@@ -1,1 +1,10 @@
-- Première version avec les fonctionnalités de base
+- Architecture de base posée
+- Ecran d'accueil.
+- Page des paramètres.
+- Affichage complet des recettes sauvegardées.
+- Organisation et navigation des recettes par dossiers
+- Système de filtrage pour afficher uniquement les recettes favorites ou marquées (marque-pages).
+- Fonctionnalité de recherche intégrée.
+- Écran détaillé pour consulter l'intégralité d'une recette (ingrédients, étapes, etc.).
+- Mode Édition permettant de modifier manuellement les informations d'une recette.
+- Mode Cuisine (Cook Mode) implémenté pour un suivi facilité étape par étape lors de la préparation.
